@@ -12,15 +12,15 @@ There are a bunch of snippets, a few project templates and debugger visualizer t
 
 Please consider the following links to get familiar with the general concepts, project templates, snippets and creating new projects.
 
-* [General Concepts]("https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/General-concepts")
-* [Project templates]("https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/M2-project-templates")
-* [Snippets]("https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/M2-snippets")
-* [Creating new projects]("https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/Starting-new-M2-projects")
+* [General Concepts](https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/General-concepts)
+* [Project templates](https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/M2-project-templates)
+* [Snippets](https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/M2-snippets)
+* [Creating new projects](https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/Starting-new-M2-projects)
 
 ### Contribution
-We keen to hear back from the community improving both [SPMeta2]("https://github.com/SubPointSolutions/spmeta2") and [SPMeta2 Extensions for Visual Studio]("https://github.com/SubPointSolutions/spmeta2-vsixextensions"). Whenever you like or dislike something, give us a shot so that we can fix that:
-* Join [SPMeta2 Yammer Network]("https://www.yammer.com/spmeta2feedback")
-* Suggest something at [SPMeta2 UserVoice]("https://subpointsolutions.uservoice.com")
-* Get your hand dirty and pull to [SPMeta2]("https://github.com/SubPointSolutions/spmeta2") or [SPMeta2 Extensions for Visual Studio]("https://github.com/SubPointSolutions/spmeta2-vsixextensions") repos
+We keen to hear back from the community improving both [SPMeta2](https://github.com/SubPointSolutions/spmeta2) and [SPMeta2 Extensions for Visual Studio](https://github.com/SubPointSolutions/spmeta2-vsixextensions). Whenever you like or dislike something, give us a shot so that we can fix that:
+* Join [SPMeta2 Yammer Network](https://www.yammer.com/spmeta2feedback)
+* Suggest something at [SPMeta2 UserVoice](https://subpointsolutions.uservoice.com)
+* Get your hand dirty and pull to [SPMeta2](https://github.com/SubPointSolutions/spmeta2) or [SPMeta2 Extensions for Visual Studio](https://github.com/SubPointSolutions/spmeta2-vsixextensions) repos
 * Give a few hint via github issues
-* Follow us @ [twitter]("https://twitter.com/spmeta2") :)
+* Follow us @ [twitter](https://twitter.com/spmeta2) :)
