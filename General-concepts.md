@@ -35,7 +35,7 @@ Ultimately, M2 based solution might have several projects as following
 * **MyIntranet.Tests** - a unit-test project
 
 Here is how it might look like for a 'MyIntranet' project:
-[TODO, VS picture of 'MyIntranet' project]
+![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/General-concepts/img/M2Solution.png)
 
 **MyIntranet.Model** project is supposed to be a pure .NET library containing M2 POCOs - definitions and models without dependencies on SharePoint CSOM or SSOM runtime. Having build you model that way, you eliminate dependency on SharePoint runtime so that you can provision the model via CSOM under console application, remote event receiver, SharePoint app or add-in as well as via SSOM under *.wsp package and its feature, PowerShell, console app or anything else. It might be a case for ISVs who build intranets for both SharePoint 2010, 2013 and O365 and who interested to share the codebase across project within limiting it to a specific SharePoint runtime such CSOM or SSOM.
 
@@ -50,7 +50,7 @@ Having said that, for smaller projects it might be unreasonable and overengineer
 
 ### Project-wide naming
 Using [SPMeta2 Extensions for Visual Studio]("https://github.com/SubPointSolutions/spmeta2-vsixextensions"), you can create a new **MyIntranet.Model** project just in a few click. Here is how it might look like for a 'MyIntranet' project:
-[TODO, VS picture of 'MyIntranet' project - expanded 'Model' project]
+![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/General-concepts/img/M2ModelProjectExpanded.png)
 
 The actual creation process is documented here, so let's focus on the folder structure, naming convention and purpose.
 
@@ -77,7 +77,7 @@ All generated classes have a 'project' specific prefix such as "Intr" by default
 
 The idea is that "S" can stand for "SimpleIntranet" project you are working on, or "Dm" can stand for "Document Management" system you are working on. Once you have "S" or "Dm" prefix for some classed, it becomes extremely easy and enjoyable to look up a needed class with the Visual Studio IntelliSense. Just type "S" or type "Dm" and enjoy the result. For 'MyIntranet' the prefix might be 'My', so that's what we see once type 'My':
 
-[TODO, a picture if my-prefix-IntelliSense]
+![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/General-concepts/img/M2ProjectPrefix.png)
 
 For instance, we are interested in all webs have in the solution, so we type "SWebs" or "DmWebs". The content types would be 'SContentTypes' or "DmContentTypes" and the fields would go as "SFields" and "DmFields". Too easy, so why don't so that?
 
@@ -103,7 +103,7 @@ The following folders are used:
 * /UI - all that has its representation, master pages, publishing layouts, web part, user custom actions
 
 That's how it looks like in the 'MyIntranet' project:
-[TODO, a picture of expanded /Definitions folder]
+![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/General-concepts/img/M2DefinitionsFolder.png)
 
 Depending on your project, there might be a need to introduce new definitions, such as farm solutions or farm features or something else, so consider to reasonable follow pre-generated folder structure and create reasonable names new folders.
 
@@ -122,7 +122,7 @@ We tend to split models into several smaller classes dividing them by SharePoint
 * RootWebModel, contains root web level artifact
 
 That's how it looks like in the 'MyIntranet' project:
-[TODO, a picture of expanded /Models folder]
+![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/General-concepts/img/M2ModelsFolder.png)
 
 If project has a set of subsites, then every sub site should have a dedicated web model. Such models go to /SubWebs folder. Tend to have a self-contained site or web models, so that they can be deployed independently - pnly site, only web, only sub web model. 
 
