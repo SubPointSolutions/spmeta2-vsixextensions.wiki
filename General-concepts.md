@@ -140,9 +140,14 @@ Every project should have at least one 'XXXProvisionService' - a class responsib
 
 [SPMeta2 Extensions for Visual Studio]("https://github.com/SubPointSolutions/spmeta2-vsixextensions"), allows to create a model project with 'no provision, POCOs only' options, so that no provision services and SharePoint dependencies is introduced. In that case, a provision service should live in the other assembly.
 
-On case if you embed provision service in the model project, there is a 'XXXProvisionService' generated under /Service folders. It has a full set of methods allowing to either deploy everything, to deploy a bit of the model - only site model, only root web model and so on.
+In case if you embed provision service in the model project, there is a 'XXXProvisionService' generated under /Service folders. It has a full set of methods allowing to either deploy everything, to deploy a bit of the model - only site model, only root web model and so on.
 
-Depending on your project, you might be interested in configuring provision from the UI, from the app.config, from the console input ans o on. All options work well.
+Generated 'MyIntraner' provision with snatdard and CSOM provision will look as follow:
+
+![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/General-concepts/img/M2ProvisionServiceFolder.png)
+
+
+Depending on your project, you might be interested in configuring provision from the UI, from the app.config, from the console input and so on. All options work well.
 
 ### Additional links and further reading
 * [M2 Basics](http://docs.subpointsolutions.com/spmeta2/basics/)
