@@ -1,5 +1,0 @@
-[Home]("https://github.com/SubPointSolutions/spmeta2-vsixextensions/")
-[General concepts]("https://github.com/SubPointSolutions/spmeta2-vsixextensions/")
-[M2 project templates]("https://github.com/SubPointSolutions/spmeta2-vsixextensions/")
-[M2 snippets]("https://github.com/SubPointSolutions/spmeta2-vsixextensions/")
-[Creating new M2 projects]("https://github.com/SubPointSolutions/spmeta2-vsixextensions/")
