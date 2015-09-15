@@ -93,7 +93,7 @@ At this stage we setup a nice and fully repeatable intranet project showing up a
 #### Provision
 **If you set a particular SharePoint provision runtime** while creating the projects, then you will have a pre-generated provision class under /Service folder. It has two methods to provision either 'everything' or just 'some bits' of the whole model as following:
 
-```
+```cs
 public void DeployIntranet(ClientContext context)
 public void DeployIntranet(ClientContext context, Options options)
 ```
@@ -102,7 +102,7 @@ To get things provisioned, create a new console application or unit test, create
 
 **If you have not set a SharePoint provision runtime** and went with the plain POCOs, then create a new console application or unit test, create a new ClientContents (or SPSite) object and then use the following snippet as a jump-started:
 
-```
+```cs
 // create correct provision service
 // SharePoint Foundation: CSOMProvisionService / SSOMProvisionService
 // SharePoint Standard: StandardCSOMProvisionService / StandardSSOMProvisionService
