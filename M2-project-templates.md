@@ -132,7 +132,7 @@ Once all setup, here is a your first, fantastic, ready-to-use SharePoint Intrane
 
 ![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/M2-project-templates/M2.MyIntranet.Full.png)
 
-* [Full Size Image Link](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/M2-project-templates/M2.MyIntranet.Full.png)
+* [Full size image link](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/M2-project-templates/M2.MyIntranet.Full.png)
 
 ### SPMeta2 Console Provision project template
 
