@@ -173,3 +173,7 @@ Once file is opened and saved, a corresponding *.cs file with the class names 'A
 Altogether, the console project template, pre-generated utils, app.config and T4 config item template help to bootstrap the basic provision console application in a few clicks.
 
 ### Further reading
+* [General Concepts](https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/General-concepts)
+* [M2 Intranet Model project](https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/M2-Intranet-Model-project)
+* [M2 Console Provision project](https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/M2-Console-Provision-project)
+* [M2 Snippets](https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/M2-Snippets)
