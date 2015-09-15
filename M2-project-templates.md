@@ -40,13 +40,14 @@ And then you will be asked to provide project specific settings as per the follo
 [TODO, creating a new 'Model' project]
 
 Here are mode details on the settings:
-| Parameter Name  	|  Sample value	|  Description 	|
-|---	|---	|---	|
-| Project prefix  	|   'MyInt'	| That value will be used as a prefix for some files and classed during the project generation. Please refer to [General concepts](https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/General-concepts) for mode details.	|
-| Site fields group | _MyIntantet | That value will be used as a 'Group' property for all fields. Can be changed later.  |
-| Content types group | _MyIntantet | That value will be used as a 'Group' property for all content types. Can be changed later.  |
-| Target platform edition | as per choices | That options suggests which NuGet packages and assemblies to add to your projects. Foundation won't add 'SPMeta2.Standard' packages and will skip all additional SharePoint assemblies. Most of the case you have at least SharePoint Standard / O365, so go with 'Standard' |
-| Target provision runtime | as per choices  |  use 'POCOs only' options if you want to eliminate SharePoint runtime dependency, overwise pick the right one for you  |
+
+|Parameter Name  	|  Sample value	|  Description |
+|-------------	|-------------	|-------------	|
+|Project prefix  	|   'MyInt'	| That value will be used as a prefix for some files and classed during the project generation. Please refer to [General concepts](https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/General-concepts) for mode details.|
+|Site fields group | _MyIntantet | That value will be used as a 'Group' property for all fields. Can be changed later.|
+|Content types group | _MyIntantet | That value will be used as a 'Group' property for all content types. Can be changed later.|
+|Target platform edition | as per choices | That options suggests which NuGet packages and assemblies to add to your projects. Foundation won't add 'SPMeta2.Standard' packages and will skip all additional SharePoint assemblies. Most of the case you have at least SharePoint Standard / O365, so go with 'Standard'|
+|Target provision runtime | as per choices  |  use 'POCOs only' options if you want to eliminate SharePoint runtime dependency, overwise pick the right one for you|
 
 Once set up, the project will have the following folder structure. Details on that can be found in [General concepts](https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/General-concepts).
 
