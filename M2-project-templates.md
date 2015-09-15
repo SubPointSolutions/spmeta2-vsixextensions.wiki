@@ -16,7 +16,7 @@ Visual Studio project templates provide a consistent and reusable way to bootstr
 
 [SPMeta2 Extensions for Visual Studio]("https://github.com/SubPointSolutions/spmeta2-vsixextensions") contains a few pre-defined project templates for 'Intranet Model' and 'Console Provision' project creation. That simplifies initial project setup, creates recommended folder structure, initial files and classes as per the suggestions in the [General concepts](https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/General-concepts) document.
 
-![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/M2-project-templates/M2ModelProjectExpanded.png)
+![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/M2-project-templates/M2NewProjectWizard.png)
 
 In nutshell, here is a general idea of the project separation and responsibilities:
 * 'Intranet Model' - contains 'WHAT TO PROVISION STUFF' - SharePoint artifacts' 
@@ -27,7 +27,7 @@ This template bootstraps a new .NET library with predefined folder structure, fi
 * Definitions  - simple saying, SharePoint artifact such as fields, content types, etc...
 * Models - same artifact that are grouped together into local pieces, models
 
-![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/M2-project-templates/M2NewProjectWizard.png)
+![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/M2-project-templates/M2ModelProjectExpanded.png)
 
 Depending on the case, you might keep that project a pure .NET library with SPMeta2 POCO classes only, so that you can reuse it later within CSOM or SSOM based provision, or you might include a provision logic (ProvisionService) inside that project, so that you will have a dependency on a specific SharePoint runtime.
 
