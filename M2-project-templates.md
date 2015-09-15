@@ -16,7 +16,7 @@ Visual Studio project templates provide a consistent and reusable way to bootstr
 
 [SPMeta2 Extensions for Visual Studio]("https://github.com/SubPointSolutions/spmeta2-vsixextensions") contains a few pre-defined project templates for 'Intranet Model' and 'Console Provision' project creation. That simplifies initial project setup, creates recommended folder structure, initial files and classes as per the suggestions in the [General concepts](https://github.com/SubPointSolutions/spmeta2-vsixextensions/wiki/General-concepts) document.
 
-[TODO, an image of the model/console templates]
+![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/M2-project-templates/M2ModelProjectExpanded.png)
 
 In nutshell, here is a general idea of the project separation and responsibilities:
 * 'Intranet Model' - contains 'WHAT TO PROVISION STUFF' - SharePoint artifacts' 
@@ -27,17 +27,13 @@ This template bootstraps a new .NET library with predefined folder structure, fi
 * Definitions  - simple saying, SharePoint artifact such as fields, content types, etc...
 * Models - same artifact that are grouped together into local pieces, models
 
-[TODO, a solution pucture with red on the modle project]
+![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/M2-project-templates/M2NewProjectWizard.png)
 
 Depending on the case, you might keep that project a pure .NET library with SPMeta2 POCO classes only, so that you can reuse it later within CSOM or SSOM based provision, or you might include a provision logic (ProvisionService) inside that project, so that you will have a dependency on a specific SharePoint runtime.
 
-Once creating a project based on this template, you will be required to provide a project name and location:
+Once creating a project based on this template, you will be required to provide a project name and location, and then you will be asked to provide project specific settings as per the following screen:
 
-[TODO, creating a new 'Model' project]
-
-And then you will be asked to provide project specific settings as per the followig screen:
-
-[TODO, creating a new 'Model' project]
+![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/M2-project-templates/M2NewProjectWizard.Runtime.png)
 
 Here are mode details on the settings:
 
@@ -134,7 +130,8 @@ Use the following services as per correct SharePoint edition:
 
 Once all setup, here is a your first, fantastic, ready-to-use SharePoint Intranet build on top of SPMeta2. Enjoy!
 
-[TODO, a screen of SharePoint intranet]
+![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/M2-project-templates/M2.MyIntranet.Full.png)
+
 ### SPMeta2 Console Provision project template
 
 
