@@ -32,11 +32,11 @@ Once creating a project based on this template, you will be required to provide 
 ![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/M2-project-templates/M2Console.Wizard.png)
 
 Here are mode details on the settings:
+
 |Parameter Name  	|  Sample value	|  Description |
 |-------------	|-------------	|-------------	|
 |Target platform edition | as per choices | That options suggests which NuGet packages and assemblies to add to your projects. Foundation won't add 'SPMeta2.Standard' packages and will skip all additional SharePoint assemblies. Most of the case you have at least SharePoint Standard / O365, so go with 'Standard'|
 |Target provision runtime | as per choices  |  use 'POCOs only' options if you want to eliminate SharePoint runtime dependency, overwise pick the right one for you|
-
 Once set up, the project will have the following folder structure and a pre-generated classes:
 
 ![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/M2-project-templates/M2Console.ProjectStructure.png)
