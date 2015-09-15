@@ -81,7 +81,7 @@ Depending on the SharePoint provision runtime you selected early, the ConsoleUti
 * WithO365Context()
 * WithCSOMContext()
 * WithSSOMContext()
-*
+
 #### Console app configuration and tracing
 
 The console application comes with a pre-generated app.config file. We update two sections to add SPMeta2 tracing to the console and the log file as well as add some app-level setting.
