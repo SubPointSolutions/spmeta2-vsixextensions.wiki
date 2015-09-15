@@ -148,10 +148,3 @@ Generated 'MyIntraner' provision with snatdard and CSOM provision will look as f
 
 
 Depending on your project, you might be interested in configuring provision from the UI, from the app.config, from the console input and so on. All options work well.
-
-### Additional links and further reading
-* [M2 Basics](http://docs.subpointsolutions.com/spmeta2/basics/)
-* [M2 Definitions](http://docs.subpointsolutions.com/spmeta2/definitions/)
-* [SharePoint Foundation Definitions](http://docs.subpointsolutions.com/spmeta2/definitions/sharepoint-foundation/)
-* [SharePoint Standard Definitions](http://docs.subpointsolutions.com/spmeta2/definitions/sharepoint-standard/)
-* [M2 Models](http://docs.subpointsolutions.com/spmeta2/models/)
