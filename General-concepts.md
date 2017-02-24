@@ -4,9 +4,9 @@ The target audience is .NET developers, team leads and software architects who a
 * Introduction to SPMeta2 library
 * Naming convention on SPMeta2 projects
 * Projects, folders structure and its purpose
-* Craftinf definitions
+* Crafting definitions
 * Crafting model
-* Crafting provision servives
+* Crafting provision services
 
 Altogether the document provides a high-level overview of building highly scalable, repeatable and easy-to-maintain projects on top of SPMeta2 library for SharePoint 2013 and O365 using both CSOM/SSOM.
 
@@ -19,7 +19,7 @@ Before continue, please get familiar with the following in-depth overview of SPM
 * [M2 Basics - how it works](http://docs.subpointsolutions.com/spmeta2/basics/)
 * [A console application how-to](http://docs.subpointsolutions.com/spmeta2/basics/getting-started/)
 
-Once done, consider skimming the following provision scenario list, so that you'd get some ideas on how M2 approaches defining artists and composing them into a model:
+Once done, consider skimming the following provision scenario list, so that you'd get some ideas on how M2 approaches defining artifacts and composing them into a model:
 
 * [100+ scenarios and samples](http://docs.subpointsolutions.com/spmeta2/scenarios/)
 
@@ -40,7 +40,7 @@ Here is how it might look like for a 'MyIntranet' project:
 
 **MyIntranet.Model** project is supposed to be a pure .NET library containing M2 POCOs - definitions and models without dependencies on SharePoint CSOM or SSOM runtime. Having build you model that way, you eliminate dependency on SharePoint runtime so that you can provision the model via CSOM under console application, remote event receiver, SharePoint app or add-in as well as via SSOM under *.wsp package and its feature, PowerShell, console app or anything else. It might be a case for ISVs who build intranets for both SharePoint 2010, 2013 and O365 and who interested to share the codebase across project within limiting it to a specific SharePoint runtime such CSOM or SSOM.
 
-Having said that, for smaller projects it might be unreasonable and overengineered to follow that separation so that you might have dependency on CSOM/SSOM or even bothg runtimes within your model project.
+Having said that, for smaller projects it might be unreasonable and overengineered to follow that separation so that you might have dependency on CSOM/SSOM or even both runtimes within your model project.
 
 **MyIntranet.Provision** totally depends on the nature of your project. It might be a console app, a SharePoint provider hosted app, a PowerShell script or even an old-plain *.wsp farm solution. The main purpose of the project is to provision M2 model from **MyIntranet.Model** project to SharePoint. Would it be CSOM or SSOM, that's up to you.
 
@@ -60,12 +60,12 @@ The actual creation process is documented here, so let's focus on the folder str
 **MyIntranet.Model** project has the following folders structure:
 
 * /Consts - contains 'project constants' classes
-* /Definitions - contains M2 definition classes grouped by subfolders / speficic
+* /Definitions - contains M2 definition classes grouped by subfolders / specific
 * /Extensions - houses 'project specific' extension methods 
 * /Models - contains M2 site, root web and web models
 * /Modules and /Modules/Explicit - stores assets to be deployed to SharePoint, img/css/html/etc
 * /Services - stores provisioning services, either CSOM/SSOM, or both
-* /Utils - any kind of 'project specific' usullitis go here
+* /Utils - any kind of 'project specific' utilities go here
 
 The development flow goes as following:
 * Adding new definitions to the /Definition folder/files
@@ -108,7 +108,7 @@ That's how it looks like in the 'MyIntranet' project:
 
 ![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/General-concepts/img/M2DefinitionsFolder.png)
 
-Depending on your project, there might be a need to introduce new definitions, such as farm solutions or farm features or something else, so consider to reasonable follow pre-generated folder structure and create reasonable names new folders.
+Depending on your project, there might be a need to introduce new definitions, such as farm solutions or farm features or something else, so consider to reasonably follow pre-generated folder structure and create reasonable names for new folders.
 
 Additional links:
 * [M2 Basics](http://docs.subpointsolutions.com/spmeta2/basics/)
@@ -121,14 +121,14 @@ There is a folder /Models which stores site and web models.
 
 We tend to split models into several smaller classes dividing them by SharePoint 'scope' - site level, root web level, home web, and then set of the 'specific' webs. There are at least two models which are pre-generated for every project:
 
-* Site model, contains site level artifacts
-* RootWebModel, contains root web level artifact
+* SiteModel, contains site level artifacts
+* RootWebModel, contains root web level artifacts
 
 That's how it looks like in the 'MyIntranet' project:
 
 ![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/General-concepts/img/M2ModelsFolder.png)
 
-If project has a set of subsites, then every sub site should have a dedicated web model. Such models go to /SubWebs folder. Tend to have a self-contained site or web models, so that they can be deployed independently - pnly site, only web, only sub web model. 
+If project has a set of subsites, then every sub site should have a dedicated web model. Such models go to /SubWebs folder. Tend to have a self-contained site or web models, so that they can be deployed independently - only site, only web, only sub web model. 
 
 Additional links:
 * [M2 Basics](http://docs.subpointsolutions.com/spmeta2/basics/)
@@ -142,7 +142,7 @@ Every project should have at least one 'XXXProvisionService' - a class responsib
 
 In case if you embed provision service in the model project, there is a 'XXXProvisionService' generated under /Service folders. It has a full set of methods allowing to either deploy everything, to deploy a bit of the model - only site model, only root web model and so on.
 
-Generated 'MyIntraner' provision with snatdard and CSOM provision will look as follow:
+Generated 'MyIntranet' provision with standard and CSOM provision will look as follow:
 
 ![](https://raw.githubusercontent.com/SubPointSolutions/spmeta2-vsixextensions/dev/SPMeta2.VsixExtensions.Docs/Resources/General-concepts/img/M2ProvisionServiceFolder.png)
 
